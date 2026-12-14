@@ -34,4 +34,4 @@ I occasionally pen down my thoughts on the AI world on Medium: My CS journey, op
 
 **📬 Happy to connect!**
 
-Please reach out if you would like to collaborate on open source or talk through anything AI or product. Reach me on [LinkedIn](https://www.linkedin.com/in/nathan-chan-9a50a8285/), GitHub, or [Email](nathanchan124@gmail.com).
+Please reach out if you would like to collaborate on open source or talk through anything AI or product. Reach me on [LinkedIn](https://www.linkedin.com/in/nathan-chan-9a50a8285/), GitHub, or [Email](mailto:nathanchan124@gmail.com).
