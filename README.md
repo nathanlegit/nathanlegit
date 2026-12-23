@@ -3,8 +3,8 @@
 **👋 About Me**
 
 - CS @ University College London (2026 - 2029)
-- Co-founder and CTO of impactnet, focused on shipping civic tech in Singapore
-- Into AI engineering and AI safety: building AI systems that work, and checking that they're safe
+- Co-founder and CTO of impactnet, shipping civic tech in Singapore
+- Interested in AI engineering and AI safety: building AI systems that work, and checking that they're safe
 - Outside of building: songwriting, padel, and mostly just hanging out with cool people
 
 **🚧 Currently building**
