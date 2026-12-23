@@ -13,7 +13,7 @@
 
 **🤝 Team Repos**
 
-- [`Tesseract`](https://github.com/aevoq/Tesseract.ai) (3rd place) — An ad generator that turns a product brief into a finished 15-second video ad, built for the No Slop Allowed hackathon (36 Labs x fal) on 28 Nov 2026. I worked on the video generation pipeline.
+- [`Tesseract`](https://github.com/aevoq/Tesseract.ai) (3rd place) — An ad generator that turns a product brief into a finished 15-second video ad, built for the 36 Labs x fal No Slop Allowed hackathon on 28 Nov 2026. I worked on the video generation pipeline.
 - [`Acuity`](https://github.com/aevoq/Acuity/tree/main/app) — A walking and bus navigation app for blind and low vision people that works without signal, built for the AI Agents for Accessibility Hackathon on 7 Nov 2026. I worked on the app, offline map and routing.
 - [`Chase agent`](https://github.com/PocoTimes/CNA_AlfrdxCognition) — An accounting agent that identifies missing records in clients' data and drafts a message to reconcile the gaps, built for the ALFRD Hackathon (Alfrd x Cognition track) on 5 Dec 2026. I built the frontend.
 
