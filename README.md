@@ -19,10 +19,10 @@
 
 **📦 Personal Projects**
 
-- [`NameIt`](https://github.com/nathanlegit/NameIt) — Audio descriptions for how-to videos that tell people who are blind or have low vision what "this" and "that" refer to. Built for the Meta Global AI Developer Hackathon 2026
-- [`LectureLens`](https://github.com/nathanlegit/LectureLens) — A study tool that turns recorded lectures into cited, quizzable summaries and notes by reading what is on the screen and not just a transcript, built for the UCL Claude Hackathon on 16 Oct 2026 (Honourable Mention)
-- [`pathfinder`](https://github.com/nathanlegit/pathfinder) — A personalised internship/spring week sourcing application built for the TinyFish Build Night on 5 Oct 2026
-- [`neetcode-submissions`](https://github.com/nathanlegit/neetcode-submissions) — my NeetCode 150 attempts
+- [`NameIt`](https://github.com/nathanlegit/NameIt) — Audio descriptions for how-to videos that tell people who are blind or have low vision what "this" and "that" refer to. Built for the Meta Global AI Developer Hackathon 2026.
+- [`LectureLens`](https://github.com/nathanlegit/LectureLens)(Honourable Mention) — A study tool that turns recorded lectures into cited, quizzable summaries and notes by reading what is on the screen and not just a transcript, built for the UCL Claude Hackathon on 16 Oct 2026. 
+- [`pathfinder`](https://github.com/nathanlegit/pathfinder) — A personalised internship/spring week sourcing application built for the TinyFish Build Night on 5 Oct 2026.
+- [`neetcode-submissions`](https://github.com/nathanlegit/neetcode-submissions) — my NeetCode 150 attempts.
 
 **🛠️ Stack**
 
