@@ -13,14 +13,14 @@
 
 **🤝 Team Repos**
 
-- [`Tesseract`](https://github.com/aevoq/Tesseract.ai)(3rd place) — An ad generator that turns a product brief into a finished 15-second video ad, built for the No Slop Allowed hackathon (36 Labs x fal) on 28 Nov 2026. I worked on the video generation pipeline.
+- [`Tesseract`](https://github.com/aevoq/Tesseract.ai) (3rd place) — An ad generator that turns a product brief into a finished 15-second video ad, built for the No Slop Allowed hackathon (36 Labs x fal) on 28 Nov 2026. I worked on the video generation pipeline.
 - [`Acuity`](https://github.com/aevoq/Acuity/tree/main/app) — A walking and bus navigation app for blind and low vision people that works without signal, built for the AI Agents for Accessibility Hackathon on 7 Nov 2026. I worked on the app, offline map and routing.
 - [`Chase agent`](https://github.com/PocoTimes/CNA_AlfrdxCognition) — An accounting agent that identifies missing records in clients' data and drafts a message to reconcile the gaps, built for the ALFRD Hackathon (Alfrd x Cognition track) on 5 Dec 2026. I built the frontend.
 
 **📦 Personal Projects**
 
+- [`LectureLens`](https://github.com/nathanlegit/LectureLens) (Honourable Mention) — A study tool that turns recorded lectures into cited, quizzable summaries and notes by reading what is on the screen and not just a transcript, built for the UCL Claude Hackathon on 16 Oct 2026. 
 - [`NameIt`](https://github.com/nathanlegit/NameIt) — Audio descriptions for how-to videos that tell people who are blind or have low vision what "this" and "that" refer to. Built for the Meta Global AI Developer Hackathon 2026.
-- [`LectureLens`](https://github.com/nathanlegit/LectureLens)(Honourable Mention) — A study tool that turns recorded lectures into cited, quizzable summaries and notes by reading what is on the screen and not just a transcript, built for the UCL Claude Hackathon on 16 Oct 2026. 
 - [`pathfinder`](https://github.com/nathanlegit/pathfinder) — A personalised internship/spring week sourcing application built for the TinyFish Build Night on 5 Oct 2026.
 - [`neetcode-submissions`](https://github.com/nathanlegit/neetcode-submissions) — my NeetCode 150 attempts.
 
